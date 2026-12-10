@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHAN CHÍ VỸ / FREE KEY SYSTEM — Key 1H 3D</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       1. 3D DARK-BLUE & BLACK DESIGN TOKENS
+       ===================================================================== */
+    :root {
+      --bg-void: #02060e;
+      --bg-deep: #040d1d;
+      --bg-panel: #07172e;
+      --bg-card: #091d3a;
+      --bg-card-elevated: #0c254a;
+      --blue-glow: #38bdf8;
+      --blue-bright: #0ea5e9;
+      --blue-deep: #0369a1;
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --border-soft: rgba(56, 189, 248, 0.24);
+      --border-strong: rgba(56, 189, 248, 0.52);
+      --emerald-bg: rgba(16, 185, 129, 0.14);
+      --emerald-border: rgba(52, 211, 153, 0.45);
+      --emerald-text: #6ee7b7;
+      --rose-bg: rgba(244, 63, 94, 0.14);
+      --rose-border: rgba(251, 113, 133, 0.45);
+      --rose-text: #fda4af;
+      --amber-bg: rgba(245, 158, 11, 0.14);
+      --amber-border: rgba(251, 191, 36, 0.45);
+      --amber-text: #fcd34d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-void);
+      background-image:
+        radial-gradient(circle at 14% 8%, rgba(14, 165, 233, 0.2) 0%, transparent 42%),
+        radial-gradient(circle at 86% 10%, rgba(56, 189, 248, 0.13) 0%, transparent 38%),
+        radial-gradient(circle at 50% 96%, rgba(3, 105, 161, 0.18) 0%, transparent 52%),
+        linear-gradient(180deg, #030a17 0%, #02060e 100%);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .bg-grid-3d {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.16;
+      background-image:
+        linear-gradient(to right, rgba(56, 189, 248, 0.18) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.18) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 92%);
+    }
+
+    .app-shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 16px 14px 56px;
+    }
+
+    @media (min-width: 640px) {
+      .app-shell {
+        padding: 22px 20px 64px;
+      }
+    }
+
+    /* =====================================================================
+       2. 3D SURFACES, BUTTONS, INPUTS & STATUS BADGES
+       ===================================================================== */
+    .panel-3d {
+      background: linear-gradient(160deg, rgba(12, 37, 74, 0.94) 0%, rgba(5, 18, 38, 0.98) 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.62),
+        0 4px 0 rgba(2, 24, 46, 0.96),
+        inset 0 1px 0 rgba(186, 230, 253, 0.18);
+    }
+
+    .btn-3d {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.15;
+      cursor: pointer;
+      user-select: none;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: transform 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease, opacity 0.14s ease;
+    }
+
+    .btn-3d:hover:not(:disabled):not([aria-disabled="true"]) {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
+    .btn-3d:active:not(:disabled):not([aria-disabled="true"]) {
+      transform: translateY(2px);
+    }
+
+    .btn-3d:disabled,
+    .btn-3d[aria-disabled="true"] {
+      opacity: 0.48;
+      cursor: not-allowed;
+      transform: none;
+      filter: none;
+    }
+
+    .btn-blue-3d {
+      color: #ffffff;
+      background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%);
+      border-color: rgba(186, 230, 253, 0.55);
+      box-shadow: 0 3px 0 #03436b, 0 8px 18px rgba(14, 165, 233, 0.32);
+    }
+
+    .btn-emerald-3d {
+      color: #022318;
+      background: linear-gradient(180deg, #34d399 0%, #10b981 100%);
+      border-color: rgba(167, 243, 208, 0.8);
+      box-shadow: 0 3px 0 #065f46, 0 8px 20px rgba(16, 185, 129, 0.35);
+    }
+
+    .btn-dark-3d {
+      color: #e2e8f0;
+      background: linear-gradient(180deg, #132c4e 0%, #09172c 100%);
+      border-color: rgba(125, 211, 252, 0.28);
+      box-shadow: 0 3px 0 #040c18;
+    }
+
+    .btn-zalo-3d {
+      color: #ffffff;
+      background: linear-gradient(180deg, #2298ff 0%, #0068ff 100%);
+      border-color: rgba(191, 219, 254, 0.65);
+      box-shadow: 0 3px 0 #003e99, 0 8px 18px rgba(0, 104, 255, 0.34);
+    }
+
+    .btn-amber-3d {
+      color: #271500;
+      background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+      border-color: rgba(254, 243, 199, 0.72);
+      box-shadow: 0 3px 0 #78350f, 0 8px 18px rgba(245, 158, 11, 0.28);
+    }
+
+    .btn-danger-3d {
+      color: var(--rose-text);
+      background: linear-gradient(180deg, #4c1124 0%, #2a0713 100%);
+      border-color: var(--rose-border);
+      box-shadow: 0 3px 0 #160208;
+    }
+
+    .input-3d,
+    .select-3d,
+    .textarea-3d {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      background: rgba(2, 10, 23, 0.9);
+      color: #f8fafc;
+      font-size: 13px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .input-3d,
+    .select-3d {
+      min-height: 42px;
+      padding: 8px 12px;
+    }
+
+    .textarea-3d {
+      padding: 10px 12px;
+      line-height: 1.5;
+      resize: vertical;
+    }
+
+    .input-3d:focus,
+    .select-3d:focus,
+    .textarea-3d:focus {
+      outline: none;
+      border-color: #38bdf8;
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.24);
+    }
+
+    /* =====================================================================
+       3. 10 KEY 1H CARDS GRID
+       ===================================================================== */
+    .slots-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .slots-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .slots-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .slot-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px;
+      border-radius: 18px;
+      background: linear-gradient(165deg, rgba(14, 43, 84, 0.94) 0%, rgba(5, 17, 36, 0.98) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.34);
+      box-shadow:
+        0 12px 24px rgba(0, 0, 0, 0.56),
+        0 4px 0 #022442,
+        inset 0 1px 0 rgba(186, 230, 253, 0.2);
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .slot-card.is-available:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.75);
+      box-shadow:
+        0 16px 30px rgba(2, 132, 199, 0.25),
+        0 4px 0 #03436b,
+        inset 0 1px 0 rgba(224, 242, 254, 0.36);
+    }
+
+    .slot-card.is-empty {
+      border-color: rgba(251, 113, 133, 0.38);
+      background: linear-gradient(165deg, rgba(35, 13, 26, 0.88) 0%, rgba(7, 13, 26, 0.98) 100%);
+      box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.52),
+        0 4px 0 #240712;
+    }
+
+    .stock-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .stock-badge.has-stock {
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald-text);
+    }
+
+    .stock-badge.no-stock {
+      background: var(--rose-bg);
+      border: 1px solid var(--rose-border);
+      color: var(--rose-text);
+    }
+
+    /* =====================================================================
+       4. NON-BLOCKING CLOSED MODALS & TOAST CONTAINER
+       ===================================================================== */
+    .modal-backdrop {
+      display: none !important;
+      pointer-events: none !important;
+      visibility: hidden !important;
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      background: rgba(1, 6, 15, 0.82);
+      backdrop-filter: blur(6px);
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex !important;
+      pointer-events: auto !important;
+      visibility: visible !important;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 20px;
+      padding: 18px;
+      background: linear-gradient(165deg, #0b2242 0%, #051224 100%);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.82), 0 4px 0 #022849;
+    }
+
+    #toastContainer {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: min(380px, calc(100vw - 28px));
+      pointer-events: none;
+    }
+
+    .toast-item {
+      pointer-events: auto;
+      padding: 11px 14px;
+      border-radius: 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      background: rgba(6, 22, 46, 0.96);
+      color: #f8fafc;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.65);
+    }
+
+    .toast-item.is-ok {
+      border-color: var(--emerald-border);
+      background: rgba(6, 44, 33, 0.96);
+      color: #d1fae5;
+    }
+
+    .toast-item.is-err {
+      border-color: var(--rose-border);
+      background: rgba(58, 12, 26, 0.96);
+      color: #ffe4e6;
+    }
+
+    .toast-item.is-warn {
+      border-color: var(--amber-border);
+      background: rgba(56, 34, 5, 0.96);
+      color: #fef3c7;
+    }
+
+    .hidden-view {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid-3d" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       5. LINK4M FULL-SCRIPT CONFIGURATION & LOADER
+       ===================================================================== -->
+  <script type="text/javascript">
+    var link4m_url = 'https://link4m.co/';
+    var link4m_api_token = '6ace2cec1a8e521cb032cbe4';
+    var link4m_advert = 2;
+    var link4m_exclude_domains = ['example.com', 'yoursite.com'];
+  </script>
+  <script src='//link4m.co/js/full-script.js'></script>
+
+  <div class="app-shell">
+    <!-- ===================================================================
+         6. HEADER NAVIGATION, ZALO ONE-CLICK & NON-GOOGLE GUEST ACCOUNT
+         =================================================================== -->
+    <header class="panel-3d" style="padding: 12px 16px; margin-bottom: 16px;">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <!-- 3D Wolf Mascot Header Icon -->
+          <div style="width: 46px; height: 46px; flex-shrink: 0;" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="46" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="wolfHeaderGrad" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#7dd3fc" />
+                  <stop offset="50%" stop-color="#0284c7" />
+                  <stop offset="100%" stop-color="#042442" />
+                </linearGradient>
+                <linearGradient id="wolfHeaderSnout" x1="20" y1="28" x2="44" y2="54" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#e0f2fe" />
+                  <stop offset="100%" stop-color="#38bdf8" />
+                </linearGradient>
+              </defs>
+              <polygon points="10,8 24,20 14,32" fill="url(#wolfHeaderGrad)" stroke="#bae6fd" stroke-width="1.5" />
+              <polygon points="54,8 40,20 50,32" fill="url(#wolfHeaderGrad)" stroke="#bae6fd" stroke-width="1.5" />
+              <polygon points="32,12 50,26 44,48 32,58 20,48 14,26" fill="url(#wolfHeaderGrad)" stroke="#7dd3fc" stroke-width="1.8" />
+              <polygon points="32,29 41,42 32,57 23,42" fill="url(#wolfHeaderSnout)" />
+              <polygon points="21,28 28,31 23,35" fill="#fef08a" />
+              <polygon points="43,28 36,31 41,35" fill="#fef08a" />
+              <polygon points="28,44 36,44 32,50" fill="#020617" />
+            </svg>
+          </div>
+
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-black tracking-wide text-sm sm:text-base text-white">PHAN CHÍ VỸ</span>
+              <span class="mono text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-sky-500/20 border border-sky-400/40 text-sky-200">
+                FREE KEY SYSTEM • 1H
+              </span>
+            </div>
+            <p class="text-xs text-slate-300 truncate mt-0.5">
+              Hệ thống phát Key 1H • Captcha + Link4M (0/1 → 1/1) • Chống trùng tuyệt đối
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="headerAccountBadge" class="mono text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-900/90 border border-sky-400/30 text-sky-200">
+            Khách: Guest-0000
+          </span>
+          <button id="homeNavBtn" type="button" class="btn-3d btn-blue-3d">
+            Trang Chủ (10 Mục)
+          </button>
+          <a id="zaloOneClickBtn" href="https://zalo.me/0974165214" target="_blank" rel="noopener noreferrer" class="btn-3d btn-zalo-3d">
+            Zalo: 0974165214
+          </a>
+          <button id="openAdminBtn" type="button" class="btn-3d btn-dark-3d">
+            Admin
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================================================================
+         7. MAIN HOME VIEW (HERO + SESSION KEY BANNER + 10 KEY 1H SLOTS)
+         =================================================================== -->
+    <main id="homeView">
+      <section class="panel-3d p-4 sm:p-6 mb-5">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+          <div class="flex items-start sm:items-center gap-4">
+            <!-- 3D Wolf Mascot Hero Icon -->
+            <div style="width: 72px; height: 72px; flex-shrink: 0;" aria-hidden="true">
+              <svg viewBox="0 0 96 96" width="72" height="72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="wolfHeroGrad" x1="12" y1="8" x2="84" y2="88" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#bae6fd" />
+                    <stop offset="45%" stop-color="#0ea5e9" />
+                    <stop offset="100%" stop-color="#032544" />
+                  </linearGradient>
+                  <linearGradient id="wolfHeroSnout" x1="28" y1="36" x2="68" y2="82" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#f0f9ff" />
+                    <stop offset="100%" stop-color="#38bdf8" />
+                  </linearGradient>
+                </defs>
+                <circle cx="48" cy="48" r="44" fill="rgba(14,165,233,0.14)" stroke="rgba(125,211,252,0.35)" stroke-width="2" />
+                <polygon points="16,14 36,30 22,50" fill="url(#wolfHeroGrad)" stroke="#e0f2fe" stroke-width="2" />
+                <polygon points="80,14 60,30 74,50" fill="url(#wolfHeroGrad)" stroke="#e0f2fe" stroke-width="2" />
+                <polygon points="48,18 74,40 66,72 48,86 30,72 22,40" fill="url(#wolfHeroGrad)" stroke="#7dd3fc" stroke-width="2.2" />
+                <polygon points="48,44 61,63 48,84 35,63" fill="url(#wolfHeroSnout)" />
+                <polygon points="31,42 42,46 34,53" fill="#fde047" />
+                <polygon points="65,42 54,46 62,53" fill="#fde047" />
+                <polygon points="42,66 54,66 48,75" fill="#020617" />
+              </svg>
+            </div>
+
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/35 text-sky-200 text-xs font-extrabold mb-2">
+                <span>LINH VẬT SÓI 3D</span>
+                <span>•</span>
+                <span class="mono">0/1 → 1/1 LINK4M</span>
+              </div>
+              <h1 class="text-xl sm:text-3xl font-black tracking-tight text-white">
+                PHAN CHÍ VỸ / FREE KEY SYSTEM
+              </h1>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
+                Nhận Key 1H qua <strong class="text-sky-300">10 mục (MỤC 01 – MỤC 10)</strong> bằng tài khoản Khách/Người dùng (không dùng Google). Xác thực Captcha &amp; vượt Link4M từ <strong class="text-amber-300">0/1</strong> lên <strong class="text-emerald-300">1/1</strong> để nhận key ngay, tự động trừ <strong class="text-sky-300">-1 key</strong> và khóa mục khi hết key.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5 sm:gap-3 shrink-0">
+            <div class="rounded-2xl p-3 bg-slate-950/75 border border-sky-400/25 text-center">
+              <div class="text-[11px] font-bold text-slate-400">Tổng tồn kho</div>
+              <div id="heroTotalStock" class="mono text-lg sm:text-xl font-black text-emerald-300 mt-0.5">0 key</div>
+            </div>
+            <div class="rounded-2xl p-3 bg-slate-950/75 border border-sky-400/25 text-center">
+              <div class="text-[11px] font-bold text-slate-400">Mục còn key</div>
+              <div id="heroActiveSlots" class="mono text-lg sm:text-xl font-black text-sky-300 mt-0.5">0/10</div>
+            </div>
+            <div class="rounded-2xl p-3 bg-slate-950/75 border border-sky-400/25 text-center">
+              <div class="text-[11px] font-bold text-slate-400">Đã phát ra</div>
+              <div id="heroIssuedCount" class="mono text-lg sm:text-xl font-black text-amber-300 mt-0.5">0</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 pt-4 border-t border-sky-400/15 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+          <div id="link4mRuntimeStatus" class="text-xs font-semibold text-sky-200 flex flex-wrap items-center gap-2">
+            <span class="inline-block w-2 h-2 rounded-full bg-sky-400"></span>
+            <span>Link4M Full-Script: <strong class="mono text-white">https://link4m.co/</strong> • Token <strong class="mono text-sky-300">6ace2cec...cbe4</strong> • Bước <strong class="mono text-amber-300">0/1 → 1/1</strong></span>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="guestNicknameInput" class="text-xs font-bold text-slate-300">Tên người dùng (Khách):</label>
+            <input id="guestNicknameInput" type="text" class="input-3d mono" style="width: auto; min-width: 150px; min-height: 36px; padding: 5px 10px;" placeholder="Guest-0000" />
+            <button id="saveGuestNameBtn" type="button" class="btn-3d btn-dark-3d" style="min-height: 36px; padding: 5px 11px; font-size: 12px;">
+              Lưu tên
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Session-Only Claimed Key Card with Save-Elsewhere Warning -->
+      <section id="sessionKeyBanner" class="panel-3d hidden-view p-4 sm:p-5 mb-5" style="border-color: rgba(52, 211, 153, 0.58); background: linear-gradient(155deg, rgba(6, 54, 43, 0.94) 0%, rgba(4, 18, 34, 0.98) 100%);">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-3">
+          <div>
+            <span class="mono text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-400/20 border border-emerald-300/45 text-emerald-200">
+              ĐÃ HOÀN TẤT LINK4M 1/1 • KEY 1H CHỈ HIỂN THỊ TRONG PHIÊN NÀY
+            </span>
+            <h2 id="sessionKeyTitle" class="text-base sm:text-lg font-black text-white mt-1.5">
+              Key 1H của bạn đã sẵn sàng
+            </h2>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="copySessionKeyBtn" type="button" class="btn-3d btn-emerald-3d">
+              Sao chép Key
+            </button>
+            <button id="dismissSessionKeyBtn" type="button" class="btn-3d btn-dark-3d">
+              Đóng thẻ phiên
+            </button>
+          </div>
+        </div>
+
+        <div id="sessionKeyValueBox" class="mono text-sm sm:text-base font-extrabold px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-emerald-400/40 text-emerald-200 break-all select-all">
+          —
+        </div>
+
+        <div class="mt-3 p-3 rounded-xl bg-amber-500/15 border border-amber-300/45 text-amber-200 text-xs font-bold leading-relaxed">
+          LƯU Ý BẮT BUỘC: Hãy sao chép và lưu key này ra chỗ khác (Ghi chú, Zalo, sổ tay...) ngay bây giờ! Khi bạn đóng, tải lại hoặc rời khỏi trang, thẻ key của phiên này sẽ biến mất — key đã được đánh dấu đã sử dụng và sẽ KHÔNG bao giờ cấp lại cho bất kỳ ai khác.
+        </div>
+      </section>
+
+      <!-- Filter Controls for 10 Slots -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-black text-white">10 Mục Key 1H (MỤC 01 – MỤC 10)</h2>
+          <p class="text-xs text-slate-400">Mặc định 0 key mỗi mục • Tự động trừ -1 khi nhận • Tự động khóa khi còn 0 key</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="filterAllBtn" type="button" class="btn-3d btn-blue-3d" style="min-height: 36px; padding: 6px 12px; font-size: 12px;">
+            Tất cả (10)
+          </button>
+          <button id="filterAvailableBtn" type="button" class="btn-3d btn-dark-3d" style="min-height: 36px; padding: 6px 12px; font-size: 12px;">
+            Còn key
+          </button>
+          <button id="filterEmptyBtn" type="button" class="btn-3d btn-dark-3d" style="min-height: 36px; padding: 6px 12px; font-size: 12px;">
+            Hết key (0)
+          </button>
+        </div>
+      </div>
+
+      <!-- 10 Key 1H Cards Grid -->
+      <section id="slotsGrid" class="slots-grid" aria-label="10 mục Key 1H"></section>
+    </main>
+
+    <!-- ===================================================================
+         8. PRIVATE ADMIN CONSOLE (TOP KEY ADDITION + WAREHOUSE + LOGS)
+         =================================================================== -->
+    <section id="adminView" class="hidden-view">
+      <div class="panel-3d p-4 mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <span class="mono text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-sky-500/20 border border-sky-400/40 text-sky-200">
+            ADMIN CONSOLE • PHAN CHÍ VỸ
+          </span>
+          <h2 class="text-lg sm:text-xl font-black text-white mt-1">
+            Quản Trị Kho Key 1H &amp; Nhật Ký Phát Key
+          </h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="adminBackHomeBtn" type="button" class="btn-3d btn-dark-3d">
+            Về Trang Chủ
+          </button>
+          <button id="adminLogoutBtn" type="button" class="btn-3d btn-danger-3d">
+            Đăng xuất Admin
+          </button>
+        </div>
+      </div>
+
+      <!-- TOP SECTION: THÊM KEY VÀO KHO (CHỈ ADMIN) -->
+      <div id="adminAddKeySection" class="panel-3d p-4 sm:p-5 mb-5" style="border-color: rgba(52, 211, 153, 0.58); background: linear-gradient(155deg, rgba(10, 46, 68, 0.96) 0%, rgba(4, 15, 31, 0.99) 100%);">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <span class="mono text-[10px] font-black px-2.5 py-0.5 rounded-full bg-emerald-400/15 border border-emerald-300/45 text-emerald-300">
+              CHỈ ADMIN • CHỐNG TRÙNG TỰ ĐỘNG
+            </span>
+            <h3 class="text-base sm:text-lg font-black text-white mt-1">
+              THÊM KEY VÀO KHO (CHỈ ADMIN)
+            </h3>
+          </div>
+          <span id="adminSelectedSlotBadge" class="stock-badge no-stock mono">
+            MỤC 01 (K1H-01) • 0 key
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3.5 mb-3.5">
+          <div>
+            <label for="adminTargetSlotSelect" class="block text-xs font-extrabold text-sky-200 mb-1.5">
+              Chọn mục Key 1H (MỤC 01 → MỤC 10)
+            </label>
+            <select id="adminTargetSlotSelect" class="select-3d mono font-bold"></select>
+          </div>
+
+          <div class="p-3 rounded-xl bg-slate-950/80 border border-sky-400/25">
+            <label for="adminSingleKeyInput" class="block text-xs font-extrabold text-sky-200 mb-1.5">
+              Thêm nhanh 1 key đơn lẻ
+            </label>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input id="adminSingleKeyInput" type="text" class="input-3d mono flex-1" placeholder="Ví dụ: PCV-1H-2026-KEY01" />
+              <button id="adminAddSingleKeyBtn" type="button" class="btn-3d btn-blue-3d shrink-0">
+                Thêm 1 key này
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+              <label for="adminBulkKeysInput" class="text-xs font-extrabold text-sky-200">
+                Thêm nhiều key (mỗi dòng 1 key hoặc cách nhau dấu phẩy / khoảng trắng)
+              </label>
+              <span id="adminLivePreviewStats" class="mono text-xs font-extrabold text-cyan-300">
+                0 dòng • 0 key hợp lệ • 0 trùng lặp
+              </span>
+            </div>
+            <textarea id="adminBulkKeysInput" rows="4" class="textarea-3d mono" placeholder="Dán nhiều key vào đây (mỗi dòng 1 key hoặc cách nhau dấu phẩy / khoảng trắng)..."></textarea>
+            <div id="adminDuplicatePreviewBox" class="hidden-view mt-2 p-2.5 rounded-xl bg-amber-500/15 border border-amber-300/45 text-amber-200 text-xs font-bold break-all"></div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button id="adminSubmitKeysBtn" type="button" class="btn-3d btn-emerald-3d">
+            THÊM KEY VÀO KHO
+          </button>
+          <button id="adminClearInputBtn" type="button" class="btn-3d btn-dark-3d">
+            Xóa ô nhập
+          </button>
+          <button id="adminClearSlotStockBtn" type="button" class="btn-3d btn-danger-3d">
+            Xóa sạch tồn kho mục này
+          </button>
+        </div>
+        <p id="adminAddKeyFeedback" class="text-xs font-bold text-emerald-300 mt-2.5 min-h-[18px]"></p>
+      </div>
+
+      <!-- WAREHOUSE TABLE & BACKUP CONTROLS -->
+      <div class="panel-3d p-4 sm:p-5 mb-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <h3 class="text-base font-black text-white">Tồn Kho 10 Mục Key 1H</h3>
+            <p class="text-xs text-slate-400">Hiển thị số lượng key từng mục và trạng thái mở/khóa</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="exportJsonBtn" type="button" class="btn-3d btn-blue-3d" style="min-height: 36px; padding: 6px 12px; font-size: 12px;">
+              Xuất JSON
+            </button>
+            <button id="triggerImportJsonBtn" type="button" class="btn-3d btn-dark-3d" style="min-height: 36px; padding: 6px 12px; font-size: 12px;">
+              Nhập JSON
+            </button>
+            <input id="importJsonFileInput" type="file" accept=".json,application/json" class="hidden" />
+            <button id="resetAllDataBtn" type="button" class="btn-3d btn-danger-3d" style="min-height: 36px; padding: 6px 12px; font-size: 12px;">
+              Reset kho &amp; nhật ký
+            </button>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-sky-400/20 text-sky-300">
+                <th class="py-2.5 px-2.5">Mục</th>
+                <th class="py-2.5 px-2.5">Mã mục</th>
+                <th class="py-2.5 px-2.5">Số lượng key</th>
+                <th class="py-2.5 px-2.5">Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody id="adminWarehouseTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ISSUED KEYS LOG -->
+      <div class="panel-3d p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <h3 class="text-base font-black text-white">Nhật Ký Key Đã Phát Cho Người Dùng</h3>
+            <p class="text-xs text-slate-400">Mỗi key chỉ cấp 1 lần duy nhất (chống trùng tuyệt đối)</p>
+          </div>
+          <span id="adminIssuedLogCount" class="mono text-xs font-extrabold px-2.5 py-1 rounded-full bg-sky-500/15 border border-sky-400/35 text-sky-200">
+            0 bản ghi
+          </span>
+        </div>
+
+        <div id="adminIssuedLogsList" class="space-y-2.5"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =====================================================================
+       9. CLAIM MODAL (CAPTCHA + LINK4M 0/1 -> 1/1 + RELIABLE FALLBACK)
+       =================================================================== -->
+  <div id="claimModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="claimModalTitle">
+    <div class="modal-card">
+      <div class="flex items-start justify-between gap-3 pb-3 border-b border-sky-400/20">
+        <div>
+          <span id="claimStepBadge" class="mono text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-300/45 text-amber-200">
+            LINK4M: 0/1
+          </span>
+          <h3 id="claimModalTitle" class="text-lg font-black text-white mt-1.5">
+            Xác thực Captcha &amp; Link4M (0/1 → 1/1)
+          </h3>
+        </div>
+        <button id="closeClaimModalBtn" type="button" class="btn-3d btn-dark-3d" style="min-height: 36px; padding: 5px 10px;">
+          Đóng
+        </button>
+      </div>
+
+      <div class="mt-4 space-y-3.5 text-xs sm:text-sm text-slate-200">
+        <div class="p-3 rounded-xl bg-slate-950/75 border border-sky-400/25 space-y-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-slate-400">Mục Key 1H:</span>
+            <strong id="claimSlotLabel" class="mono text-sky-300">MỤC 01 (K1H-01)</strong>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-slate-400">Số lượng key tồn kho:</span>
+            <strong id="claimSlotStock" class="mono text-emerald-300">0 key</strong>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-slate-400">Người dùng:</span>
+            <strong id="claimRecipientLabel" class="mono text-white">Guest-0000</strong>
+          </div>
+        </div>
+
+        <!-- Step A: Captcha Verification -->
+        <div class="p-3 rounded-xl bg-slate-950/75 border border-sky-400/25">
+          <div class="flex items-center justify-between gap-2 mb-1.5">
+            <label for="captchaAnswerInput" class="text-xs font-extrabold text-sky-200">
+              Bước 1 — Captcha: <span id="captchaPromptText" class="mono text-amber-300">3 + 4 = ?</span>
+            </label>
+            <button id="refreshCaptchaBtn" type="button" class="btn-3d btn-dark-3d" style="min-height: 30px; padding: 3px 9px; font-size: 11px;">
+              Đổi mã
+            </button>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="captchaAnswerInput" type="text" inputmode="numeric" class="input-3d mono flex-1" placeholder="Nhập đáp án Captcha" />
+            <button id="verifyCaptchaBtn" type="button" class="btn-3d btn-amber-3d shrink-0">
+              Xác nhận Captcha
+            </button>
+          </div>
+          <p id="captchaStatusText" class="text-xs font-bold text-slate-300 mt-1.5">
+            Trạng thái Captcha: Chưa xác nhận
+          </p>
+        </div>
+
+        <!-- Step B: Link4M (0/1 -> 1/1) with Fallback -->
+        <div class="p-3 rounded-xl bg-sky-500/10 border border-sky-400/30 text-xs text-sky-100 leading-relaxed">
+          Bước 2 — Vượt Link4M (<strong class="mono text-amber-300">0/1</strong> → <strong class="mono text-emerald-300">1/1</strong>): Nhấn <strong>Mở Link4M (0/1)</strong> để vượt link hoặc dùng nút dự phòng/xác nhận hoàn tất <strong>1/1</strong> nếu Link4M bị chặn quảng cáo/popup để nhận Key 1H ngay.
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 pt-1">
+          <button id="startLink4mBtn" type="button" class="btn-3d btn-blue-3d flex-1">
+            Mở Link4M (0/1)
+          </button>
+          <button id="completeLink4mStepBtn" type="button" class="btn-3d btn-emerald-3d flex-1">
+            Hoàn tất 1/1 &amp; Nhận Key
+          </button>
+        </div>
+
+        <p id="claimModalStatus" class="text-xs font-bold text-amber-200 min-h-[18px]"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       10. ADMIN LOGIN MODAL (chivy / vy@26092014)
+       =================================================================== -->
+  <div id="adminLoginModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+    <div class="modal-card" style="max-width: 420px;">
+      <div class="flex items-center justify-between gap-2 pb-3 border-b border-sky-400/20">
+        <h3 id="adminLoginTitle" class="text-base font-black text-white">
+          Đăng Nhập Admin
+        </h3>
+        <button id="closeAdminLoginBtn" type="button" class="btn-3d btn-dark-3d" style="min-height: 34px; padding: 4px 10px; font-size: 12px;">
+          Đóng
+        </button>
+      </div>
+
+      <form id="adminLoginForm" class="mt-4 space-y-3">
+        <div>
+          <label for="adminUserInput" class="block text-xs font-bold text-sky-200 mb-1">Tài khoản</label>
+          <input id="adminUserInput" type="text" class="input-3d mono" autocomplete="username" placeholder="Nhập tài khoản Admin" required />
+        </div>
+        <div>
+          <label for="adminPassInput" class="block text-xs font-bold text-sky-200 mb-1">Mật khẩu</label>
+          <input id="adminPassInput" type="password" class="input-3d mono" autocomplete="current-password" placeholder="Nhập mật khẩu Admin" required />
+        </div>
+        <p id="adminLoginError" class="text-xs font-bold text-rose-300 min-h-[16px]"></p>
+        <button type="submit" class="btn-3d btn-emerald-3d w-full">
+          Đăng nhập
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       11. TOAST NOTIFICATION CONTAINER
+       =================================================================== -->
+  <div id="toastContainer" aria-live="polite"></div>
+
+  <!-- =====================================================================
+       12. STATE, PERSISTENCE, ANTI-DUPLICATE & CLAIM LOGIC
+       =================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      var STORAGE_KEY = 'PCV_FREE_KEY_1H_SYSTEM_V2';
+      var ADMIN_USER = 'chivy';
+      var ADMIN_PASS = 'vy@26092014';
+
+      var SLOTS_META = [
+        { slotNo: 'MỤC 01', slotCode: 'K1H-01', name: 'Key 1H Mục 01' },
+        { slotNo: 'MỤC 02', slotCode: 'K1H-02', name: 'Key 1H Mục 02' },
+        { slotNo: 'MỤC 03', slotCode: 'K1H-03', name: 'Key 1H Mục 03' },
+        { slotNo: 'MỤC 04', slotCode: 'K1H-04', name: 'Key 1H Mục 04' },
+        { slotNo: 'MỤC 05', slotCode: 'K1H-05', name: 'Key 1H Mục 05' },
+        { slotNo: 'MỤC 06', slotCode: 'K1H-06', name: 'Key 1H Mục 06' },
+        { slotNo: 'MỤC 07', slotCode: 'K1H-07', name: 'Key 1H Mục 07' },
+        { slotNo: 'MỤC 08', slotCode: 'K1H-08', name: 'Key 1H Mục 08' },
+        { slotNo: 'MỤC 09', slotCode: 'K1H-09', name: 'Key 1H Mục 09' },
+        { slotNo: 'MỤC 10', slotCode: 'K1H-10', name: 'Key 1H Mục 10' }
+      ];
+
+      var ramFallbackStorage = '';
+      var link4mScriptLoaded = false;
+      var currentSlotFilter = 'all';
+      var sessionClaimedKey = null;
+
+      var captchaState = {
+        a: 3,
+        b: 4,
+        verified: false
+      };
+
+      var claimFlowState = {
+        slotId: null,
+        link4mOpened: false,
+        link4mCompleted: false
+      };
+
+      function createDefaultSlots() {
+        var arr = [];
+        for (var i = 0; i < SLOTS_META.length; i++) {
+          arr.push({
+            id: 'slot-' + (i + 1),
+            slotNo: SLOTS_META[i].slotNo,
+            slotCode: SLOTS_META[i].slotCode,
+            name: SLOTS_META[i].name,
+            stock: []
+          });
+        }
+        return arr;
+      }
+
+      function generateGuestName() {
+        return 'Guest-' + Math.floor(1000 + Math.random() * 9000);
+      }
+
+      function createDefaultState() {
+        return {
+          guestName: generateGuestName(),
+          adminLoggedIn: false,
+          slots: createDefaultSlots(),
+          issuedKeys: []
+        };
+      }
+
+      function readStorageRaw() {
+        try {
+          if (window.localStorage) {
+            var val = window.localStorage.getItem(STORAGE_KEY);
+            if (val !== null) return val;
+          }
+        } catch (err) {
+          // Use RAM fallback
+        }
+        return ramFallbackStorage || null;
+      }
+
+      function writeStorageRaw(raw) {
+        ramFallbackStorage = raw;
+        try {
+          if (window.localStorage) {
+            window.localStorage.setItem(STORAGE_KEY, raw);
+          }
+        } catch (err) {
+          // Keep RAM fallback when localStorage is restricted
+        }
+      }
+
+      function normalizeState(rawObj) {
+        var base = createDefaultState();
+        if (!rawObj || typeof rawObj !== 'object') return base;
+
+        if (typeof rawObj.guestName === 'string' && rawObj.guestName.trim()) {
+          base.guestName = rawObj.guestName.trim().slice(0, 32);
+        }
+        base.adminLoggedIn = Boolean(rawObj.adminLoggedIn);
+
+        var freshSlots = createDefaultSlots();
+        if (Array.isArray(rawObj.slots)) {
+          for (var i = 0; i < freshSlots.length; i++) {
+            var defSlot = freshSlots[i];
+            for (var j = 0; j < rawObj.slots.length; j++) {
+              var candidate = rawObj.slots[j];
+              if (candidate && (candidate.id === defSlot.id || candidate.slotCode === defSlot.slotCode)) {
+                if (Array.isArray(candidate.stock)) {
+                  var uniqueStock = [];
+                  for (var k = 0; k < candidate.stock.length; k++) {
+                    var keyStr = String(candidate.stock[k] || '').trim();
+                    if (keyStr && uniqueStock.indexOf(keyStr) === -1) {
+                      uniqueStock.push(keyStr);
+                    }
+                  }
+                  defSlot.stock = uniqueStock;
+                }
+                break;
+              }
+            }
+          }
+        }
+        base.slots = freshSlots;
+
+        if (Array.isArray(rawObj.issuedKeys)) {
+          var logs = [];
+          for (var m = 0; m < rawObj.issuedKeys.length; m++) {
+            var item = rawObj.issuedKeys[m];
+            if (item && typeof item.key === 'string' && item.key.trim()) {
+              logs.push({
+                id: String(item.id || ('iss-' + m + '-' + Date.now())),
+                key: item.key.trim(),
+                slotNo: String(item.slotNo || 'MỤC 01'),
+                slotCode: String(item.slotCode || 'K1H-01'),
+                slotName: String(item.slotName || 'Key 1H'),
+                recipient: String(item.recipient || 'Guest'),
+                claimedAt: String(item.claimedAt || new Date().toLocaleString('vi-VN'))
+              });
+            }
+          }
+          base.issuedKeys = logs;
+        }
+
+        return base;
+      }
+
+      function loadState() {
+        var raw = readStorageRaw();
+        if (!raw) return createDefaultState();
+        try {
+          return normalizeState(JSON.parse(raw));
+        } catch (err) {
+          return createDefaultState();
+        }
+      }
+
+      var state = loadState();
+
+      function saveSystemState() {
+        try {
+          writeStorageRaw(JSON.stringify(state));
+        } catch (err) {
+          showToast('Lỗi khi lưu dữ liệu hệ thống.', 'err');
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str === null || str === undefined ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function showToast(msg, variant) {
+        var container = document.getElementById('toastContainer');
+        if (!container) return;
+        var el = document.createElement('div');
+        el.className = 'toast-item' + (variant === 'ok' ? ' is-ok' : variant === 'err' ? ' is-err' : variant === 'warn' ? ' is-warn' : '');
+        el.textContent = String(msg || '');
+        container.appendChild(el);
+
+        window.setTimeout(function () {
+          if (el && el.parentNode) {
+            el.parentNode.removeChild(el);
+          }
+        }, 3600);
+      }
+
+      function copyToClipboard(text, label) {
+        var value = String(text || '');
+        if (!value) {
+          showToast('Không có key để sao chép.', 'err');
+          return;
+        }
+        var ok = false;
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = value;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+        } catch (err) {
+          ok = false;
+        }
+
+        if (ok) {
+          showToast((label || 'Đã sao chép') + ': ' + value, 'ok');
+        } else if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(value).then(function () {
+            showToast((label || 'Đã sao chép') + ': ' + value, 'ok');
+          }).catch(function () {
+            showToast('Hãy bôi đen và copy thủ công: ' + value, 'warn');
+          });
+        } else {
+          showToast('Hãy bôi đen và copy thủ công: ' + value, 'warn');
+        }
+      }
+
+      function getSlotById(slotId) {
+        for (var i = 0; i < state.slots.length; i++) {
+          if (state.slots[i].id === slotId) return state.slots[i];
+        }
+        return state.slots[0] || null;
+      }
+
+      function isDuplicateKey(keyValue) {
+        var target = String(keyValue || '').trim();
+        if (!target) return false;
+
+        for (var i = 0; i < state.slots.length; i++) {
+          var st = state.slots[i].stock || [];
+          for (var j = 0; j < st.length; j++) {
+            if (st[j] === target) return true;
+          }
+        }
+
+        for (var k = 0; k < state.issuedKeys.length; k++) {
+          if (state.issuedKeys[k].key === target) return true;
+        }
+
+        return false;
+      }
+
+      function analyzeKeyBatch(rawInput) {
+        var text = String(rawInput || '');
+        var lines = text.split(/\r?\n/).filter(function (line) {
+          return line.trim().length > 0;
+        });
+        var tokens = text.split(/[\s,;]+/).map(function (tok) {
+          return tok.trim();
+        }).filter(function (tok) {
+          return tok.length > 0;
+        });
+
+        var seenInBatch = Object.create(null);
+        var validUnique = [];
+        var duplicates = [];
+
+        for (var i = 0; i < tokens.length; i++) {
+          var tk = tokens[i];
+          if (seenInBatch[tk] || isDuplicateKey(tk)) {
+            if (duplicates.indexOf(tk) === -1) duplicates.push(tk);
+          } else {
+            seenInBatch[tk] = true;
+            validUnique.push(tk);
+          }
+        }
+
+        return {
+          lineCount: lines.length,
+          validUnique: validUnique,
+          duplicates: duplicates
+        };
+      }
+
+      // =====================================================================
+      // 13. RENDER FUNCTIONS
+      // =====================================================================
+      function renderHeaderAndHero() {
+        var badge = document.getElementById('headerAccountBadge');
+        var guestInput = document.getElementById('guestNicknameInput');
+        var totalStockEl = document.getElementById('heroTotalStock');
+        var activeSlotsEl = document.getElementById('heroActiveSlots');
+        var issuedCountEl = document.getElementById('heroIssuedCount');
+
+        if (badge) {
+          badge.textContent = state.adminLoggedIn
+            ? ('Admin: ' + ADMIN_USER + ' • ' + state.guestName)
+            : ('Khách: ' + state.guestName);
+        }
+        if (guestInput && document.activeElement !== guestInput) {
+          guestInput.value = state.guestName;
+        }
+
+        var totalStock = 0;
+        var activeSlots = 0;
+        for (var i = 0; i < state.slots.length; i++) {
+          var cnt = Array.isArray(state.slots[i].stock) ? state.slots[i].stock.length : 0;
+          totalStock += cnt;
+          if (cnt > 0) activeSlots += 1;
+        }
+
+        if (totalStockEl) totalStockEl.textContent = totalStock + ' key';
+        if (activeSlotsEl) activeSlotsEl.textContent = activeSlots + '/10';
+        if (issuedCountEl) issuedCountEl.textContent = String(state.issuedKeys.length);
+      }
+
+      function renderLink4mStatus() {
+        var el = document.getElementById('link4mRuntimeStatus');
+        if (!el) return;
+        var scriptText = link4mScriptLoaded
+          ? 'full-script.js đã sẵn sàng'
+          : 'Đang kiểm tra / chế độ dự phòng 0/1 → 1/1';
+        el.innerHTML =
+          '<span class="inline-block w-2 h-2 rounded-full ' + (link4mScriptLoaded ? 'bg-emerald-400' : 'bg-amber-400') + '"></span>' +
+          '<span>Link4M: <strong class="mono text-white">' + escapeHtml(window.link4m_url || 'https://link4m.co/') + '</strong> • ' +
+          'Token <strong class="mono text-sky-300">6ace2cec...cbe4</strong> • ' +
+          'Bước <strong class="mono text-amber-300">0/1 → 1/1</strong> • ' +
+          '<span class="text-slate-300">' + escapeHtml(scriptText) + '</span></span>';
+      }
+
+      function renderSessionKeyBanner() {
+        var banner = document.getElementById('sessionKeyBanner');
+        var titleEl = document.getElementById('sessionKeyTitle');
+        var valEl = document.getElementById('sessionKeyValueBox');
+        if (!banner || !titleEl || !valEl) return;
+
+        if (!sessionClaimedKey) {
+          banner.classList.add('hidden-view');
+          valEl.textContent = '—';
+          return;
+        }
+
+        banner.classList.remove('hidden-view');
+        titleEl.textContent = 'Key 1H (' + sessionClaimedKey.slotNo + ' - ' + sessionClaimedKey.slotCode + ') cho ' + sessionClaimedKey.recipient;
+        valEl.textContent = sessionClaimedKey.key;
+      }
+
+      function renderSlotsGrid() {
+        var grid = document.getElementById('slotsGrid');
+        if (!grid) return;
+
+        var visibleSlots = [];
+        for (var i = 0; i < state.slots.length; i++) {
+          var s = state.slots[i];
+          var c = Array.isArray(s.stock) ? s.stock.length : 0;
+          if (currentSlotFilter === 'available' && c <= 0) continue;
+          if (currentSlotFilter === 'empty' && c > 0) continue;
+          visibleSlots.push(s);
+        }
+
+        if (!visibleSlots.length) {
+          grid.innerHTML =
+            '<div class="panel-3d p-6 text-center text-sm text-slate-300" style="grid-column: 1 / -1;">' +
+            'Không có mục Key 1H nào trong bộ lọc này.' +
+            '</div>';
+          return;
+        }
+
+        var html = '';
+        for (var j = 0; j < visibleSlots.length; j++) {
+          var slot = visibleSlots[j];
+          var stockCount = Array.isArray(slot.stock) ? slot.stock.length : 0;
+          var hasStock = stockCount > 0;
+
+          html +=
+            '<article class="slot-card ' + (hasStock ? 'is-available' : 'is-empty') + '">' +
+              '<div>' +
+                '<div class="flex items-center justify-between gap-2 mb-2.5">' +
+                  '<span class="mono text-xs font-black px-2.5 py-1 rounded-lg bg-sky-500/20 border border-sky-400/35 text-sky-200">' +
+                    escapeHtml(slot.slotNo) + ' • ' + escapeHtml(slot.slotCode) +
+                  '</span>' +
+                  '<span class="stock-badge ' + (hasStock ? 'has-stock' : 'no-stock') + ' mono">' +
+                    (hasStock ? 'CÒN KEY' : 'KHÓA (0)') +
+                  '</span>' +
+                '</div>' +
+
+                '<div class="flex items-center gap-2.5 mb-2">' +
+                  '<div style="width: 34px; height: 34px; flex-shrink: 0;" aria-hidden="true">' +
+                    '<svg viewBox="0 0 48 48" width="34" height="34" fill="none">' +
+                      '<polygon points="8,6 18,15 11,24" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>' +
+                      '<polygon points="40,6 30,15 37,24" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>' +
+                      '<polygon points="24,9 38,20 33,36 24,44 15,36 10,20" fill="#0284c7" stroke="#7dd3fc" stroke-width="1.4"/>' +
+                      '<polygon points="24,22 31,32 24,43 17,32" fill="#e0f2fe"/>' +
+                      '<circle cx="19" cy="22" r="2" fill="#facc15"/>' +
+                      '<circle cx="29" cy="22" r="2" fill="#facc15"/>' +
+                    '</svg>' +
+                  '</div>' +
+                  '<div class="min-w-0">' +
+                    '<h3 class="text-sm font-black text-white truncate">' + escapeHtml(slot.name) + '</h3>' +
+                    '<p class="mono text-[11px] text-amber-300 font-bold">Link4M: 0/1 → 1/1</p>' +
+                  '</div>' +
+                '</div>' +
+
+                '<div class="mt-2 px-3 py-2 rounded-xl bg-slate-950/75 border border-sky-400/20 flex items-center justify-between">' +
+                  '<span class="text-xs text-slate-300 font-semibold">Tồn kho:</span>' +
+                  '<span class="mono text-sm font-black ' + (hasStock ? 'text-emerald-300' : 'text-rose-300') + '">' +
+                    stockCount + ' key' +
+                  '</span>' +
+                '</div>' +
+              '</div>' +
+
+              '<button type="button" class="btn-3d ' + (hasStock ? 'btn-blue-3d' : 'btn-danger-3d') + ' w-full js-open-claim-btn" ' +
+                'data-slot-id="' + escapeHtml(slot.id) + '" ' +
+                (hasStock ? '' : 'disabled aria-disabled="true"') + '>' +
+                (hasStock ? 'Nhận Key 1H (0/1 → 1/1)' : 'Hết key (Đã khóa)') +
+              '</button>' +
+            '</article>';
+        }
+
+        grid.innerHTML = html;
+
+        var claimBtns = grid.querySelectorAll('.js-open-claim-btn');
+        for (var b = 0; b < claimBtns.length; b++) {
+          (function (btn) {
+            btn.addEventListener('click', function () {
+              if (btn.disabled || btn.getAttribute('aria-disabled') === 'true') return;
+              openClaimModal(btn.getAttribute('data-slot-id'));
+            });
+          })(claimBtns[b]);
+        }
+      }
+
+      function syncAdminSlotBadge() {
+        var selectEl = document.getElementById('adminTargetSlotSelect');
+        var badgeEl = document.getElementById('adminSelectedSlotBadge');
+        if (!selectEl || !badgeEl) return;
+        var slot = getSlotById(selectEl.value);
+        if (!slot) return;
+        var cnt = Array.isArray(slot.stock) ? slot.stock.length : 0;
+        badgeEl.textContent = slot.slotNo + ' (' + slot.slotCode + ') • ' + cnt + ' key';
+        badgeEl.className = 'stock-badge ' + (cnt > 0 ? 'has-stock' : 'no-stock') + ' mono';
+      }
+
+      function updateAdminPreview() {
+        var textarea = document.getElementById('adminBulkKeysInput');
+        var statsEl = document.getElementById('adminLivePreviewStats');
+        var dupBox = document.getElementById('adminDuplicatePreviewBox');
+        if (!textarea || !statsEl || !dupBox) return;
+
+        var info = analyzeKeyBatch(textarea.value);
+        statsEl.textContent =
+          info.lineCount + ' dòng • ' +
+          info.validUnique.length + ' key hợp lệ • ' +
+          info.duplicates.length + ' trùng lặp';
+
+        if (info.duplicates.length > 0) {
+          dupBox.textContent = 'Key trùng lặp (sẽ bỏ qua): ' + info.duplicates.join(', ');
+          dupBox.classList.remove('hidden-view');
+        } else {
+          dupBox.textContent = '';
+          dupBox.classList.add('hidden-view');
+        }
+      }
+
+      function renderAdminConsole() {
+        if (!state.adminLoggedIn) return;
+
+        var selectEl = document.getElementById('adminTargetSlotSelect');
+        if (selectEl) {
+          var prevVal = selectEl.value;
+          var opts = '';
+          for (var i = 0; i < state.slots.length; i++) {
+            var s = state.slots[i];
+            var cnt = Array.isArray(s.stock) ? s.stock.length : 0;
+            opts +=
+              '<option value="' + escapeHtml(s.id) + '">' +
+              escapeHtml(s.slotNo) + ' (' + escapeHtml(s.slotCode) + ') — ' + cnt + ' key' +
+              '</option>';
+          }
+          selectEl.innerHTML = opts;
+          if (prevVal && getSlotById(prevVal) && getSlotById(prevVal).id === prevVal) {
+            selectEl.value = prevVal;
+          } else if (state.slots.length) {
+            selectEl.value = state.slots[0].id;
+          }
+        }
+
+        syncAdminSlotBadge();
+        updateAdminPreview();
+
+        var tbody = document.getElementById('adminWarehouseTableBody');
+        if (tbody) {
+          var rows = '';
+          for (var r = 0; r < state.slots.length; r++) {
+            var sl = state.slots[r];
+            var stCnt = Array.isArray(sl.stock) ? sl.stock.length : 0;
+            rows +=
+              '<tr class="border-b border-sky-400/10">' +
+                '<td class="py-2.5 px-2.5 font-extrabold text-white">' + escapeHtml(sl.slotNo) + '</td>' +
+                '<td class="py-2.5 px-2.5 mono text-sky-300">' + escapeHtml(sl.slotCode) + '</td>' +
+                '<td class="py-2.5 px-2.5 mono font-extrabold ' + (stCnt > 0 ? 'text-emerald-300' : 'text-rose-300') + '">' + stCnt + ' key</td>' +
+                '<td class="py-2.5 px-2.5">' +
+                  '<span class="stock-badge ' + (stCnt > 0 ? 'has-stock' : 'no-stock') + ' mono">' +
+                    (stCnt > 0 ? 'ĐANG MỞ' : 'KHÓA (0)') +
+                  '</span>' +
+                '</td>' +
+              '</tr>';
+          }
+          tbody.innerHTML = rows;
+        }
+
+        var logCountEl = document.getElementById('adminIssuedLogCount');
+        var logsListEl = document.getElementById('adminIssuedLogsList');
+        if (logCountEl) logCountEl.textContent = state.issuedKeys.length + ' bản ghi';
+
+        if (logsListEl) {
+          if (!state.issuedKeys.length) {
+            logsListEl.innerHTML =
+              '<div class="p-4 rounded-xl bg-slate-950/65 border border-sky-400/15 text-xs text-slate-400 text-center">' +
+              'Chưa có key nào được phát.' +
+              '</div>';
+          } else {
+            var listHtml = '';
+            for (var L = 0; L < state.issuedKeys.length; L++) {
+              var entry = state.issuedKeys[L];
+              listHtml +=
+                '<div class="p-3 rounded-xl bg-slate-950/80 border border-sky-400/20 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">' +
+                  '<div class="min-w-0">' +
+                    '<div class="flex flex-wrap items-center gap-2">' +
+                      '<span class="mono text-xs font-extrabold px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-400/35 text-emerald-300">' +
+                        escapeHtml(entry.key) +
+                      '</span>' +
+                      '<span class="mono text-xs font-bold text-sky-300">' +
+                        escapeHtml(entry.slotNo) + ' (' + escapeHtml(entry.slotCode) + ')' +
+                      '</span>' +
+                      '<span class="text-xs text-slate-300">• Người dùng: <strong class="text-white">' + escapeHtml(entry.recipient) + '</strong></span>' +
+                    '</div>' +
+                    '<div class="mono text-[11px] text-slate-400 mt-1">' + escapeHtml(entry.claimedAt) + ' • Chống trùng: Đã khóa tái cấp</div>' +
+                  '</div>' +
+                  '<button type="button" class="btn-3d btn-dark-3d js-copy-log-btn shrink-0" style="min-height: 34px; padding: 5px 10px; font-size: 12px;" data-key="' + escapeHtml(entry.key) + '">' +
+                    'Copy key' +
+                  '</button>' +
+                '</div>';
+            }
+            logsListEl.innerHTML = listHtml;
+
+            var cBtns = logsListEl.querySelectorAll('.js-copy-log-btn');
+            for (var c = 0; c < cBtns.length; c++) {
+              (function (cBtn) {
+                cBtn.addEventListener('click', function () {
+                  copyToClipboard(cBtn.getAttribute('data-key'), 'Đã copy key');
+                });
+              })(cBtns[c]);
+            }
+          }
+        }
+      }
+
+      // =====================================================================
+      // 14. NAVIGATION, MODALS, CAPTCHA & LINK4M (0/1 -> 1/1) CLAIM FLOW
+      // =====================================================================
+      function switchView(viewName) {
+        var homeView = document.getElementById('homeView');
+        var adminView = document.getElementById('adminView');
+        if (!homeView || !adminView) return;
+
+        if (viewName === 'admin') {
+          if (!state.adminLoggedIn) {
+            openAdminLoginModal();
+            return;
+          }
+          homeView.classList.add('hidden-view');
+          adminView.classList.remove('hidden-view');
+          renderAdminConsole();
+        } else {
+          adminView.classList.add('hidden-view');
+          homeView.classList.remove('hidden-view');
+          renderHeaderAndHero();
+          renderSlotsGrid();
+        }
+      }
+
+      function openModal(id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.add('is-open');
+      }
+
+      function closeModal(id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.remove('is-open');
+      }
+
+      function openAdminLoginModal() {
+        var errEl = document.getElementById('adminLoginError');
+        var uEl = document.getElementById('adminUserInput');
+        var pEl = document.getElementById('adminPassInput');
+        if (errEl) errEl.textContent = '';
+        if (uEl) uEl.value = '';
+        if (pEl) pEl.value = '';
+        openModal('adminLoginModal');
+      }
+
+      function regenerateCaptcha() {
+        captchaState.a = Math.floor(2 + Math.random() * 8);
+        captchaState.b = Math.floor(1 + Math.random() * 9);
+        captchaState.verified = false;
+
+        var promptEl = document.getElementById('captchaPromptText');
+        var inputEl = document.getElementById('captchaAnswerInput');
+        var statusEl = document.getElementById('captchaStatusText');
+
+        if (promptEl) promptEl.textContent = captchaState.a + ' + ' + captchaState.b + ' = ?';
+        if (inputEl) inputEl.value = '';
+        if (statusEl) {
+          statusEl.textContent = 'Trạng thái Captcha: Chưa xác nhận';
+          statusEl.className = 'text-xs font-bold text-slate-300 mt-1.5';
+        }
+      }
+
+      function verifyCaptchaAnswer() {
+        var inputEl = document.getElementById('captchaAnswerInput');
+        var statusEl = document.getElementById('captchaStatusText');
+        var raw = String((inputEl && inputEl.value) || '').trim();
+        var expected = String(captchaState.a + captchaState.b);
+
+        if (raw === expected) {
+          captchaState.verified = true;
+          if (statusEl) {
+            statusEl.textContent = 'Trạng thái Captcha: Đã xác nhận thành công';
+            statusEl.className = 'text-xs font-bold text-emerald-300 mt-1.5';
+          }
+          showToast('Đã xác nhận Captcha thành công.', 'ok');
+          syncClaimModal();
+        } else {
+          captchaState.verified = false;
+          if (statusEl) {
+            statusEl.textContent = 'Trạng thái Captcha: Sai đáp án, vui lòng thử lại';
+            statusEl.className = 'text-xs font-bold text-rose-300 mt-1.5';
+          }
+          showToast('Đáp án Captcha chưa đúng.', 'err');
+        }
+      }
+
+      function syncClaimModal() {
+        var slot = getSlotById(claimFlowState.slotId);
+        if (!slot) return;
+
+        var stockCount = Array.isArray(slot.stock) ? slot.stock.length : 0;
+        var badgeEl = document.getElementById('claimStepBadge');
+        var slotLabelEl = document.getElementById('claimSlotLabel');
+        var slotStockEl = document.getElementById('claimSlotStock');
+        var recLabelEl = document.getElementById('claimRecipientLabel');
+        var startBtn = document.getElementById('startLink4mBtn');
+        var doneBtn = document.getElementById('completeLink4mStepBtn');
+        var statusEl = document.getElementById('claimModalStatus');
+
+        if (slotLabelEl) slotLabelEl.textContent = slot.slotNo + ' (' + slot.slotCode + ')';
+        if (slotStockEl) slotStockEl.textContent = stockCount + ' key';
+        if (recLabelEl) recLabelEl.textContent = state.guestName;
+
+        if (claimFlowState.link4mCompleted) {
+          if (badgeEl) {
+            badgeEl.textContent = 'LINK4M: 1/1';
+            badgeEl.className = 'mono text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-300/45 text-emerald-200';
+          }
+          if (startBtn) startBtn.textContent = 'Mở lại Link4M (1/1)';
+          if (doneBtn) doneBtn.textContent = 'Nhận Key 1H (1/1)';
+          if (statusEl) {
+            statusEl.textContent = 'Tiến độ Link4M đạt 1/1. Nhấn "Nhận Key 1H (1/1)" để cấp key và trừ -1 tồn kho.';
+            statusEl.className = 'text-xs font-bold text-emerald-300 min-h-[18px]';
+          }
+        } else {
+          if (badgeEl) {
+            badgeEl.textContent = 'LINK4M: 0/1';
+            badgeEl.className = 'mono text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-300/45 text-amber-200';
+          }
+          if (startBtn) startBtn.textContent = 'Mở Link4M (0/1)';
+          if (doneBtn) doneBtn.textContent = 'Hoàn tất 1/1 & Nhận Key';
+          if (statusEl) {
+            if (!captchaState.verified) {
+              statusEl.textContent = 'Vui lòng xác nhận Captcha trước, sau đó vượt Link4M (0/1 → 1/1).';
+            } else if (claimFlowState.link4mOpened) {
+              statusEl.textContent = 'Đã mở Link4M (0/1). Nhấn "Hoàn tất 1/1 & Nhận Key" để chuyển sang 1/1 và nhận key.';
+            } else {
+              statusEl.textContent = 'Đang ở bước 0/1. Nhấn "Mở Link4M (0/1)" hoặc "Hoàn tất 1/1 & Nhận Key".';
+            }
+            statusEl.className = 'text-xs font-bold text-amber-200 min-h-[18px]';
+          }
+        }
+      }
+
+      function openClaimModal(slotId) {
+        var slot = getSlotById(slotId);
+        if (!slot) return;
+        var count = Array.isArray(slot.stock) ? slot.stock.length : 0;
+        if (count <= 0) {
+          showToast(slot.slotNo + ' hiện đang hết key (0 key).', 'err');
+          renderSlotsGrid();
+          return;
+        }
+
+        claimFlowState.slotId = slot.id;
+        claimFlowState.link4mOpened = false;
+        claimFlowState.link4mCompleted = false;
+        regenerateCaptcha();
+        syncClaimModal();
+        openModal('claimModal');
+      }
+
+      function handleOpenLink4m() {
+        if (!captchaState.verified) {
+          showToast('Vui lòng xác nhận Captcha ở Bước 1 trước.', 'warn');
+          return;
+        }
+        claimFlowState.link4mOpened = true;
+
+        try {
+          if (typeof window.link4m_open === 'function') {
+            window.link4m_open(window.link4m_url || 'https://link4m.co/');
+          } else {
+            window.open(window.link4m_url || 'https://link4m.co/', '_blank', 'noopener,noreferrer');
+          }
+        } catch (err) {
+          // Fallback to manual 1/1 completion if blocked
+        }
+
+        syncClaimModal();
+        showToast('Đã mở Link4M (0/1). Hoàn tất bước 1/1 để nhận Key 1H.', 'warn');
+      }
+
+      function handleComplete1of1AndClaimKey() {
+        if (!captchaState.verified) {
+          showToast('Vui lòng xác nhận Captcha trước khi nhận key.', 'warn');
+          return;
+        }
+
+        var slot = getSlotById(claimFlowState.slotId);
+        if (!slot) return;
+
+        if (!Array.isArray(slot.stock) || slot.stock.length <= 0) {
+          closeModal('claimModal');
+          renderHeaderAndHero();
+          renderSlotsGrid();
+          showToast(slot.slotNo + ' đã hết key (0 key).', 'err');
+          return;
+        }
+
+        claimFlowState.link4mCompleted = true;
+        syncClaimModal();
+
+        var claimedKeyValue = null;
+        while (slot.stock.length > 0) {
+          var cand = String(slot.stock.shift() || '').trim();
+          if (cand && !isDuplicateKey(cand)) {
+            claimedKeyValue = cand;
+            break;
+          }
+        }
+
+        if (!claimedKeyValue) {
+          saveSystemState();
+          closeModal('claimModal');
+          renderHeaderAndHero();
+          renderSlotsGrid();
+          showToast(slot.slotNo + ' không còn key hợp lệ (0 key).', 'err');
+          return;
+        }
+
+        var record = {
+          id: 'key-' + Date.now() + '-' + Math.floor(Math.random() * 10000),
+          key: claimedKeyValue,
+          slotNo: slot.slotNo,
+          slotCode: slot.slotCode,
+          slotName: slot.name,
+          recipient: state.guestName,
+          claimedAt: new Date().toLocaleString('vi-VN')
+        };
+
+        state.issuedKeys.unshift(record);
+        sessionClaimedKey = record;
+
+        saveSystemState();
+        closeModal('claimModal');
+        renderHeaderAndHero();
+        renderSessionKeyBanner();
+        renderSlotsGrid();
+        if (state.adminLoggedIn) {
+          renderAdminConsole();
+        }
+
+        showToast('Hoàn tất 1/1! Đã nhận key ' + claimedKeyValue + ' (-1 tồn kho).', 'ok');
+      }
+
+      // =====================================================================
+      // 15. ADMIN KEY ADDITION & WAREHOUSE ACTIONS
+      // =====================================================================
+      function addKeysToSlot(rawText, tagLabel) {
+        if (!state.adminLoggedIn) {
+          showToast('Chỉ tài khoản Admin mới được thêm key.', 'err');
+          openAdminLoginModal();
+          return false;
+        }
+
+        var selectEl = document.getElementById('adminTargetSlotSelect');
+        var slot = getSlotById(selectEl ? selectEl.value : '');
+        if (!slot) {
+          showToast('Không tìm thấy mục Key 1H.', 'err');
+          return false;
+        }
+
+        var analysis = analyzeKeyBatch(rawText);
+        if (!analysis.validUnique.length) {
+          if (analysis.duplicates.length > 0) {
+            showToast('Key đã tồn tại hoặc bị trùng lặp, không thể thêm trùng!', 'err');
+          } else {
+            showToast('Vui lòng nhập ít nhất 1 key hợp lệ.', 'err');
+          }
+          return false;
+        }
+
+        if (!Array.isArray(slot.stock)) slot.stock = [];
+        for (var i = 0; i < analysis.validUnique.length; i++) {
+          slot.stock.push(analysis.validUnique[i]);
+        }
+
+        saveSystemState();
+        renderHeaderAndHero();
+        renderSlotsGrid();
+        renderAdminConsole();
+
+        var msg =
+          'Đã thêm +' + analysis.validUnique.length + ' key vào ' + slot.slotNo + ' (' + slot.slotCode + ') — Tồn kho: ' + slot.stock.length + ' key' +
+          (analysis.duplicates.length > 0 ? ' (bỏ qua ' + analysis.duplicates.length + ' trùng)' : '') + '.';
+        var fbEl = document.getElementById('adminAddKeyFeedback');
+        if (fbEl) fbEl.textContent = msg;
+        showToast(msg + (tagLabel ? ' [' + tagLabel + ']' : ''), 'ok');
+        return true;
+      }
+
+      // =====================================================================
+      // 16. EVENT LISTENERS & BOOTSTRAP
+      // =====================================================================
+      function bindEvents() {
+        document.getElementById('homeNavBtn').addEventListener('click', function () {
+          switchView('home');
+        });
+
+        document.getElementById('adminBackHomeBtn').addEventListener('click', function () {
+          switchView('home');
+        });
+
+        document.getElementById('openAdminBtn').addEventListener('click', function () {
+          if (state.adminLoggedIn) {
+            switchView('admin');
+          } else {
+            openAdminLoginModal();
+          }
+        });
+
+        document.getElementById('adminLogoutBtn').addEventListener('click', function () {
+          state.adminLoggedIn = false;
+          saveSystemState();
+          switchView('home');
+          showToast('Đã đăng xuất Admin.', 'info');
+        });
+
+        document.getElementById('closeAdminLoginBtn').addEventListener('click', function () {
+          closeModal('adminLoginModal');
+        });
+
+        document.getElementById('adminLoginForm').addEventListener('submit', function (ev) {
+          ev.preventDefault();
+          var uVal = String((document.getElementById('adminUserInput').value || '')).trim();
+          var pVal = String((document.getElementById('adminPassInput').value || '')).trim();
+          var errEl = document.getElementById('adminLoginError');
+
+          if (uVal === ADMIN_USER && pVal === ADMIN_PASS) {
+            state.adminLoggedIn = true;
+            saveSystemState();
+            closeModal('adminLoginModal');
+            switchView('admin');
+            showToast('Đăng nhập Admin thành công.', 'ok');
+          } else if (errEl) {
+            errEl.textContent = 'Sai tài khoản hoặc mật khẩu Admin.';
+          }
+        });
+
+        document.getElementById('saveGuestNameBtn').addEventListener('click', function () {
+          var inputEl = document.getElementById('guestNicknameInput');
+          var cleaned = String((inputEl && inputEl.value) || '').trim().slice(0, 32);
+          state.guestName = cleaned || generateGuestName();
+          saveSystemState();
+          renderHeaderAndHero();
+          showToast('Đã cập nhật tên người dùng: ' + state.guestName, 'ok');
+        });
+
+        document.getElementById('copySessionKeyBtn').addEventListener('click', function () {
+          if (sessionClaimedKey) {
+            copyToClipboard(sessionClaimedKey.key, 'Đã sao chép Key 1H');
+          }
+        });
+
+        document.getElementById('dismissSessionKeyBtn').addEventListener('click', function () {
+          sessionClaimedKey = null;
+          renderSessionKeyBanner();
+        });
+
+        document.getElementById('filterAllBtn').addEventListener('click', function () {
+          currentSlotFilter = 'all';
+          renderSlotsGrid();
+        });
+        document.getElementById('filterAvailableBtn').addEventListener('click', function () {
+          currentSlotFilter = 'available';
+          renderSlotsGrid();
+        });
+        document.getElementById('filterEmptyBtn').addEventListener('click', function () {
+          currentSlotFilter = 'empty';
+          renderSlotsGrid();
+        });
+
+        // Claim modal listeners
+        document.getElementById('closeClaimModalBtn').addEventListener('click', function () {
+          closeModal('claimModal');
+        });
+        document.getElementById('refreshCaptchaBtn').addEventListener('click', function () {
+          regenerateCaptcha();
+        });
+        document.getElementById('verifyCaptchaBtn').addEventListener('click', function () {
+          verifyCaptchaAnswer();
+        });
+        document.getElementById('captchaAnswerInput').addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter') {
+            ev.preventDefault();
+            verifyCaptchaAnswer();
+          }
+        });
+        document.getElementById('startLink4mBtn').addEventListener('click', function () {
+          handleOpenLink4m();
+        });
+        document.getElementById('completeLink4mStepBtn').addEventListener('click', function () {
+          handleComplete1of1AndClaimKey();
+        });
+
+        // Admin add-key listeners
+        document.getElementById('adminTargetSlotSelect').addEventListener('change', function () {
+          syncAdminSlotBadge();
+          updateAdminPreview();
+        });
+
+        document.getElementById('adminBulkKeysInput').addEventListener('input', function () {
+          updateAdminPreview();
+        });
+
+        document.getElementById('adminAddSingleKeyBtn').addEventListener('click', function () {
+          var singleEl = document.getElementById('adminSingleKeyInput');
+          var ok = addKeysToSlot(singleEl.value, '1 key');
+          if (ok) singleEl.value = '';
+        });
+
+        document.getElementById('adminSingleKeyInput').addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter') {
+            ev.preventDefault();
+            document.getElementById('adminAddSingleKeyBtn').click();
+          }
+        });
+
+        document.getElementById('adminSubmitKeysBtn').addEventListener('click', function () {
+          var bulkEl = document.getElementById('adminBulkKeysInput');
+          var ok = addKeysToSlot(bulkEl.value, 'Hàng loạt');
+          if (ok) {
+            bulkEl.value = '';
+            updateAdminPreview();
+          }
+        });
+
+        document.getElementById('adminClearInputBtn').addEventListener('click', function () {
+          document.getElementById('adminBulkKeysInput').value = '';
+          document.getElementById('adminSingleKeyInput').value = '';
+          updateAdminPreview();
+          showToast('Đã xóa nội dung ô nhập.', 'info');
+        });
+
+        document.getElementById('adminClearSlotStockBtn').addEventListener('click', function () {
+          if (!state.adminLoggedIn) {
+            showToast('Chỉ tài khoản Admin mới có quyền xóa tồn kho.', 'err');
+            return;
+          }
+          var selectEl = document.getElementById('adminTargetSlotSelect');
+          var slot = getSlotById(selectEl ? selectEl.value : '');
+          if (!slot) return;
+          slot.stock = [];
+          saveSystemState();
+          renderHeaderAndHero();
+          renderSlotsGrid();
+          renderAdminConsole();
+          showToast('Đã xóa tồn kho ' + slot.slotNo + ' về 0 key.', 'warn');
+        });
+
+        // JSON export / import / reset
+        document.getElementById('exportJsonBtn').addEventListener('click', function () {
+          if (!state.adminLoggedIn) return;
+          try {
+            var payload = JSON.stringify(state, null, 2);
+            var blob = new Blob([payload], { type: 'application/json' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = 'phan-chi-vy-free-key-1h.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.setTimeout(function () {
+              URL.revokeObjectURL(url);
+            }, 1500);
+            showToast('Đã xuất file JSON sao lưu.', 'ok');
+          } catch (err) {
+            showToast('Không thể xuất file JSON.', 'err');
+          }
+        });
+
+        document.getElementById('triggerImportJsonBtn').addEventListener('click', function () {
+          if (!state.adminLoggedIn) return;
+          var input = document.getElementById('importJsonFileInput');
+          if (input) input.click();
+        });
+
+        document.getElementById('importJsonFileInput').addEventListener('change', function (ev) {
+          if (!state.adminLoggedIn) return;
+          var file = ev.target && ev.target.files && ev.target.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function (loadEv) {
+            try {
+              var parsed = JSON.parse(String(loadEv.target.result || ''));
+              var keepAdmin = state.adminLoggedIn;
+              state = normalizeState(parsed);
+              state.adminLoggedIn = keepAdmin;
+              saveSystemState();
+              renderHeaderAndHero();
+              renderSlotsGrid();
+              renderAdminConsole();
+              showToast('Đã nhập dữ liệu JSON thành công.', 'ok');
+            } catch (err) {
+              showToast('File JSON không hợp lệ.', 'err');
+            }
+            ev.target.value = '';
+          };
+          reader.readAsText(file);
+        });
+
+        document.getElementById('resetAllDataBtn').addEventListener('click', function () {
+          if (!state.adminLoggedIn) return;
+          state = createDefaultState();
+          state.adminLoggedIn = true;
+          sessionClaimedKey = null;
+          saveSystemState();
+          renderHeaderAndHero();
+          renderSessionKeyBanner();
+          renderSlotsGrid();
+          renderAdminConsole();
+          showToast('Đã reset toàn bộ 10 mục về 0 key và xóa nhật ký.', 'warn');
+        });
+      }
+
+      function initLink4mEvents() {
+        var scriptTag = document.querySelector('script[src="//link4m.co/js/full-script.js"]');
+        if (!scriptTag) return;
+        scriptTag.addEventListener('load', function () {
+          link4mScriptLoaded = true;
+          renderLink4mStatus();
+        });
+        scriptTag.addEventListener('error', function () {
+          link4mScriptLoaded = false;
+          renderLink4mStatus();
+        });
+      }
+
+      function initApp() {
+        initLink4mEvents();
+        bindEvents();
+        renderHeaderAndHero();
+        renderLink4mStatus();
+        renderSessionKeyBanner();
+        renderSlotsGrid();
+        if (state.adminLoggedIn) {
+          switchView('admin');
+        } else {
+          switchView('home');
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
